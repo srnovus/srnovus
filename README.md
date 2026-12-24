@@ -148,8 +148,6 @@ Disfruto de la arquitectura de software, los servidores, la automatización, la 
   &nbsp; · &nbsp;
   <a href="https://x.com/srnovus">X (TWITTER)</a>
   &nbsp; · &nbsp;
-  <a href="https://instagram.com/srnovus">INSTAGRAM</a>
-  &nbsp; · &nbsp;
   <a href="https://instagram.com/sushell.ai">SUSHELL AI</a>
   &nbsp; · &nbsp;
   <a href="https://sushell.com">SITIO WEB</a>
